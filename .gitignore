@@ -1,0 +1,11 @@
+.env
+.env.*
+.envrc
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+*.zip
+*.tmp
+*.bak
+docs/backup-*/

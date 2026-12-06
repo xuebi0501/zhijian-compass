@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>知见罗盘 Knowledge Compass</title>
+<link rel="stylesheet" href="./app.css">
+</head>
+<body data-surface="dark">
+<a class="skip" href="#main-content">跳到主要内容</a>
+
+<header class="site-header">
+  <a href="#home" class="brand" aria-label="知见罗盘首页">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
+      <circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="1" opacity=".35"/>
+      <path d="M20 1v7M20 32v7M1 20h7M32 20h7" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M20 8l4.2 7.8L32 20l-7.8 4.2L20 32l-4.2-7.8L8 20l7.8-4.2z" fill="currentColor" opacity=".9"/>
+      <circle cx="20" cy="20" r="2.2" fill="var(--bg-0)"/>
+    </svg>
+    <span class="brand-name">知见罗盘<small>KNOWLEDGE COMPASS</small></span>
+  </a>
+  <nav aria-label="主导航" class="top-nav">
+    <a href="#home">首页</a>
+    <a href="#work">探索工作台</a>
+    <a href="#map">知识地图</a>
+    <a href="#report">研究报告</a>
+  </nav>
+  <span id="connection" class="connection">检查本地服务</span>
+</header>
+
+<main id="main-content" tabindex="-1">
+
+  <!-- 首页：搜索优先，知识星盘为原创视觉主体 -->
+  <section id="home" class="page home" aria-labelledby="home-title">
+    <div class="home-grid">
+      <div class="home-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>AI × 知识探索 · 证据可追踪</p>
+        <h1 id="home-title">把复杂的问题，<br><em>摊开来看。</em></h1>
+        <p class="home-lede">先看见关系，再读懂细节。真实来源、观点差异与证据，在同一张图上。</p>
+        <form id="home-search" class="search-console">
+          <label for="home-question">你想弄懂什么？</label>
+          <div class="search-row">
+            <input id="home-question" minlength="2" maxlength="100" required placeholder="输入概念、疑问或研究主题" autocomplete="off">
+            <button class="primary" type="submit">查找真实来源 <span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+        <div class="home-steps" aria-label="探索三步">
+          <div class="step"><span class="step-icon" aria-hidden="true">01</span><div><b>提问</b><small>说清困惑</small></div></div>
+          <div class="step"><span class="step-icon" aria-hidden="true">02</span><div><b>取证</b><small>真实来源</small></div></div>
+          <div class="step"><span class="step-icon" aria-hidden="true">03</span><div><b>看懂</b><small>地图与报告</small></div></div>
+        </div>
+      </div>
+
+      <div class="atlas-stage" role="img" aria-label="知识星盘：提问、检索、证据、洞察四个节点围绕核心问题形成轨道">
+        <svg class="atlas-svg" viewBox="0 0 520 520" aria-hidden="true">
+          <defs>
+            <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="var(--cyan)" stop-opacity=".30"/>
+              <stop offset="100%" stop-color="var(--cyan)" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="orbitStroke" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="var(--cyan)" stop-opacity=".75"/>
+              <stop offset="55%" stop-color="var(--iris)" stop-opacity=".22"/>
+              <stop offset="100%" stop-color="var(--cyan)" stop-opacity=".10"/>
+            </linearGradient>
+          </defs>
+          <g class="atlas-grid">
+            <circle cx="260" cy="260" r="228" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="2 8"/>
+            <circle cx="260" cy="260" r="178" fill="none" stroke="var(--line)" stroke-width="1"/>
+            <circle cx="260" cy="260" r="118" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="1 6"/>
+            <path d="M260 12v38M260 470v38M12 260h38M470 260h38" stroke="var(--line)" stroke-width="1"/>
+          </g>
+          <g class="atlas-orbit">
+            <circle cx="260" cy="260" r="178" fill="none" stroke="url(#orbitStroke)" stroke-width="1.4"/>
+            <circle class="atlas-travel" cx="260" cy="82" r="5" fill="var(--cyan)"/>
+            <circle class="atlas-travel atlas-travel--2" cx="438" cy="260" r="3.5" fill="var(--iris)"/>
+          </g>
+          <g class="atlas-paths" fill="none" stroke="var(--cyan)" stroke-opacity=".34" stroke-width="1.2">
+            <path d="M260 260L260 82"/><path d="M260 260L438 260"/><path d="M260 260L260 438"/><path d="M260 260L82 260"/>
+          </g>
+          <g class="atlas-nodes">
+            <g transform="translate(260 82)"><circle r="18" fill="var(--bg-2)" stroke="var(--cyan)" stroke-width="1.4"/><text y="5" text-anchor="middle">问</text></g>
+            <g transform="translate(438 260)"><circle r="18" fill="var(--bg-2)" stroke="var(--iris)" stroke-width="1.4"/><text y="5" text-anchor="middle">检</text></g>
+            <g transform="translate(260 438)"><circle r="18" fill="var(--bg-2)" stroke="var(--cyan)" stroke-width="1.4"/><text y="5" text-anchor="middle">证</text></g>
+            <g transform="translate(82 260)"><circle r="18" fill="var(--bg-2)" stroke="var(--iris)" stroke-width="1.4"/><text y="5" text-anchor="middle">洞</text></g>
+          </g>
+          <circle cx="260" cy="260" r="74" fill="url(#coreGlow)"/>
+          <g class="atlas-core">
+            <circle cx="260" cy="260" r="52" fill="var(--bg-1)" stroke="var(--cyan)" stroke-width="1.5"/>
+            <circle cx="260" cy="260" r="43" fill="none" stroke="var(--cyan)" stroke-opacity=".35" stroke-dasharray="3 5"/>
+            <text x="260" y="253" text-anchor="middle" class="core-label">核心问题</text>
+            <text x="260" y="277" text-anchor="middle" class="core-sub">COMPASS</text>
+          </g>
+        </svg>
+        <div class="atlas-caption"><span aria-hidden="true">◎</span> 原创知识星盘 · 节点对应真实研究步骤</div>
+      </div>
+    </div>
+
+    <div class="home-shelf">
+      <button type="button" data-question="RAG 和 AI Agent 有什么区别？">试试 · RAG 与 Agent</button>
+      <button type="button" data-question="MCP 和 API 有什么区别？">试试 · MCP 与 API</button>
+      <a href="#lesson">看一组概念对照示例 <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <!-- 教学示例：仍保留三种阅读模式与理解检查 -->
+  <section id="lesson" class="page lesson reading-surface" hidden>
+    <a class="back-link" href="#home">← 返回首页</a>
+    <div class="page-title"><div><small>编辑示例 · 依据两篇公开论文整理</small><h1>RAG 和 AI Agent 有什么区别？</h1></div></div>
+    <p class="conclusion">RAG 帮助系统依据资料回答。智能体围绕目标选择下一步行动，也可以把检索用作其中一步。</p>
+    <div class="lesson-modes" role="group" aria-label="选择阅读模式">
+      <button data-read="diagram" aria-pressed="true">视觉理解</button>
+      <button data-read="plain" aria-pressed="false">简明阅读</button>
+      <button data-read="expert" aria-pressed="false">专业研究</button>
+    </div>
+    <div id="diagram" class="sheet">
+      <h2>看两条工作路径</h2>
+      <div class="lanes">
+        <div><h3>RAG · 检索增强生成</h3><ol><li>输入问题</li><li>取回相关资料</li><li>结合资料生成回答</li></ol></div>
+        <div><h3>智能体 · 以 ReAct 为例</h3><ol><li>明确目标</li><li>选择工具并行动</li><li>观察结果，继续或结束</li></ol></div>
+      </div>
+    </div>
+    <div id="plain" class="sheet" hidden><h2>用日常任务理解</h2><p id="case-text"></p><button class="quiet" id="another" type="button">换个例子</button></div>
+    <div id="expert" class="sheet" hidden>
+      <h2>区别在于要解决的问题</h2>
+      <p><b>Retrieval-Augmented Generation</b>（检索增强生成）将检索到的外部资料用于生成回答。检索质量会影响回答依据。</p>
+      <p><b>AI Agent</b>（人工智能体）可以依据观察调整行动。ReAct 研究的是一种交替推理与行动的方法，不能代表所有智能体。</p>
+      <p>两篇论文研究的任务和评价方法不同，无法据此给二者排出通用优劣。</p>
+    </div>
+    <details class="sheet"><summary>核对原始证据 · 2 篇论文</summary>
+      <p>上述中文为编辑释义。生活场景用于解释概念。</p>
+      <p><a href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener noreferrer">Lewis 等 · RAG 原论文摘要 ↗</a>　支持“检索与生成结合”。</p>
+      <p><a href="https://arxiv.org/abs/2210.03629" target="_blank" rel="noopener noreferrer">Yao 等 · ReAct 原论文摘要 ↗</a>　支持“行动后根据观察调整计划”。</p>
+    </details>
+    <div class="sheet">
+      <h2>检查我的理解</h2>
+      <form id="teach-form">
+        <label for="teach">用自己的话说说两者的区别</label>
+        <textarea required minlength="2" maxlength="400" id="teach" rows="2"></textarea>
+        <p class="hint">提交后由知乎模型对照本页材料给出反馈。请勿填写个人资料。</p>
+        <button class="primary" type="submit">提交理解</button>
+        <p role="status" id="teach-feedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <div class="context-bar" id="context-bar" hidden>
+    <span id="context-title">当前探索</span>
+    <div class="reading-tools">
+      <label>语言深度 <select id="language"><option value="visual">视觉理解</option><option selected value="simple">简明阅读</option><option value="professional">专业</option></select></label>
+      <label>字号 <select id="font-size"><option value="16">标准</option><option value="18">较大</option><option value="20">大字</option></select></label>
+    </div>
+  </div>
+
+  <nav class="mode-tabs" id="mode-tabs" aria-label="知识呈现方式" hidden>
+    <a href="#work">01 快速阅读</a><a href="#map">02 视觉理解</a><a href="#views">03 深度研究</a><a href="#explore">04 自由探索</a><a href="#report">导出报告 ↗</a>
+  </nav>
+
+  <!-- 工作台：Bento 仪表盘，模块尺寸不同 -->
+  <section id="work" class="page work" hidden>
+    <div class="page-title">
+      <div><p class="eyebrow">EXPLORATION DESK</p><h1>先弄懂，再深入</h1><p>同一份资料，按自己的节奏阅读。切换方式不会丢失当前内容。</p></div>
+      <button id="check-quota" class="quiet" type="button">查看免费额度</button>
+    </div>
+
+    <form id="research-form" class="command-bar">
+      <label for="question">你想弄懂什么？</label>
+      <div class="command-row">
+        <textarea id="question" name="query" rows="2" minlength="2" maxlength="100" placeholder="例如，零基础转行数据分析，先学 Python 还是 SQL？" required></textarea>
+        <select name="source" aria-label="资料来源"><option value="zhihu">知乎站内</option><option value="web">全网资料</option></select>
+        <button class="primary" type="submit">深度研究 ↗</button>
+        <button id="search-only" type="button" class="quiet">搜索并快速阅读</button>
+        <button id="cancel" type="button" class="quiet" hidden>停止研究</button>
+      </div>
+      <div class="question-examples">
+        <button type="button" data-question="零基础转行数据分析，先学 Python 还是 SQL？">学习路线怎么选</button>
+        <button type="button" data-question="个人知识库问答，RAG 和 AI Agent 分别适合什么任务？">技术方案怎么选</button>
+      </div>
+      <p class="hint">每项业务调用先查免费额度 · 最多 3 次搜索、4 次模型调用 · 结果仅保留在本次服务内存</p>
+    </form>
+
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <div class="bento">
+      <article class="tile tile-conclusion">
+        <div class="tile-head"><span class="tile-icon" aria-hidden="true">◈</span><h2>核心结论</h2><span class="tile-kicker">先看这里</span></div>
+        <div id="quick-content"></div>
+      </article>
+
+      <article class="tile tile-timeline">
+        <div class="tile-head"><span class="tile-icon" aria-hidden="true">▤</span><h2>实际执行记录</h2></div>
+        <ol id="timeline"><li class="empty">提交问题后，在这里查看实际执行记录。</li></ol>
+        <ul id="tasks"></ul>
+      </article>
+
+      <article class="tile tile-sources">
+        <div class="tile-head"><span class="tile-icon" aria-hidden="true">▣</span><h2>证据收集</h2><span id="source-count" class="tile-kicker">0 条</span></div>
+        <div id="sources"><p class="empty">来源会随着检索完成逐条呈现。</p></div>
+      </article>
+
+      <a class="tile tile-map-cta" href="#map">
+        <div class="tile-head"><span class="tile-icon" aria-hidden="true">◇</span><h2>知识地图</h2></div>
+        <svg viewBox="0 0 220 92" aria-hidden="true" class="mini-map">
+          <path d="M18 46H92M92 46L160 20M92 46L160 72" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+          <circle cx="18" cy="46" r="7"/><circle cx="92" cy="46" r="10"/><circle cx="160" cy="20" r="6"/><circle cx="160" cy="72" r="6"/>
+        </svg>
+        <p>按问题类型生成关系图、对照图或流程图。<b>打开地图 →</b></p>
+      </a>
+
+      <a class="tile tile-understand" href="#lesson">
+        <div class="tile-head"><span class="tile-icon" aria-hidden="true">✦</span><h2>理解检查</h2></div>
+        <p>用自己的话复述一次，模型会指出准确与需要澄清的地方。</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- 观点对照：浅色阅读层 -->
+  <section id="views" class="page reading-surface" hidden>
+    <div class="page-title">
+      <div><p class="eyebrow">PERSPECTIVE BOARD</p><h1>把分歧放到依据旁边</h1><p>先看作者原话，再看适用条件。只有点击“深度研究”后才调用模型生成分析。</p></div>
+      <label class="mode-label">阅读模式<select class="reading-mode"><option value="visual">视觉理解</option><option value="professional">专业研究</option><option value="simple">简明易懂</option></select></label>
+    </div>
+    <div id="views-content" class="empty-state">完成一次研究后，查看观点对照。</div>
+  </section>
+
+  <!-- 知识地图：深色探索层 -->
+  <section id="map" class="page map-page" hidden>
+    <div class="page-title">
+      <div><p class="eyebrow">KNOWLEDGE ATLAS</p><h1>知识探索地图</h1><p>节点只显示关键词。点击节点，在右侧看解释与证据。</p></div>
+    </div>
+    <div id="map-content" class="empty-state">研究完成后，根据本次资料生成关系图。</div>
+  </section>
+
+  <section id="explore" class="page explore-page" hidden>
+    <div class="page-title"><div><p class="eyebrow">NEXT QUESTION</p><h1>下一问，往哪里走？</h1><p>在本次会话中保留探索路径。点击节点回到当时的资料。</p></div></div>
+    <ol id="exploration-path"></ol>
+    <form id="followup-form">
+      <label for="followup">基于当前问题继续追问</label>
+      <textarea id="followup" minlength="2" maxlength="60" required placeholder="例如，对小团队来说呢？"></textarea>
+      <button class="primary" type="submit">带着上下文查找来源 ↗</button>
+      <p class="hint">把当前问题与追问组合后检索，不假装模型已经理解全部历史。</p>
+    </form>
+    <div id="next-questions"></div>
+    <details class="understanding"><summary>自测一下 · 我能分清摘录和结论吗？</summary>
+      <p>找到一条来源摘录，想一想它适用于什么条件，能否支持你的判断？</p>
+      <button id="reveal-check" class="quiet" type="button">查看核对方法</button>
+      <p id="check-answer" hidden>先打开原文核对上下文。作者的经验不自动代表普遍事实；逐字匹配只能验证引用来自摘要，不能证明观点正确。</p>
+    </details>
+  </section>
+
+  <!-- 研究报告：浅色阅读层 -->
+  <section id="report" class="page reading-surface" hidden>
+    <div class="page-title">
+      <div><p class="eyebrow">RESEARCH REPORT</p><h1>研究报告</h1><p>把这次探索带走，保留所有依据与疑问。</p></div>
+      <div class="report-actions"><button id="copy" class="quiet" type="button">复制报告</button><button id="print" class="quiet" type="button">打印预览</button><button id="download" class="primary" type="button">下载 PDF</button></div>
+    </div>
+    <article id="report-content" class="report-paper"><p class="empty">完成研究后生成报告。</p></article>
+  </section>
+
+</main>
+
+<footer><span>知见罗盘 · 独立创作</span><span>基于来源摘要的 AI 整理，请核对原文。</span></footer>
+<script src="./app.js"></script>
+</body>
+</html>

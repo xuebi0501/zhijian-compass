@@ -1,0 +1,13 @@
+{
+  "name": "zhijian-compass",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "知见罗盘｜把知乎内容变成可交互知识地图的 AI × 知识理解工具",
+  "scripts": {
+    "start": "node search-server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
